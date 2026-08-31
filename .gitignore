@@ -1,0 +1,16 @@
+.env
+.env.local
+.env.production
+.env.*.local
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.next/
+.vercel/
+backend/data/chroma/
+backend/data/uploads/
+backend/data/*.db
+*.log
+.DS_Store
+Thumbs.db
